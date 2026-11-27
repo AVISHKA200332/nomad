@@ -102,12 +102,12 @@ $currentPage = $activePage ?? 'home';
             <a href="mailto:info@thelankannomad.com" class="contact-val">info@thelankannomad.com</a>
           </div>
           <div class="contact-item">
-            <span class="contact-label">WhatsApp:</span>
-            <a href="https://wa.me/94770000000" target="_blank" rel="noopener noreferrer" class="contact-val">+94 77 000 0000</a>
-          </div>
-          <div class="contact-item">
             <span class="contact-label">Business Hours:</span>
             <span class="contact-val">Mon - Fri: 9:00 AM - 6:00 PM (IST)</span>
+          </div>
+          <div class="contact-item">
+            <span class="contact-label">Consultations:</span>
+            <a href="<?= url('/contact#enquiry-form') ?>" class="contact-val">Open for Consultations</a>
           </div>
         </div>
 

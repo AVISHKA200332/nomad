@@ -8,7 +8,7 @@
 ?>
 
 <!-- ==========================================================================
-     3 DURATION OPTIONS: Clean First Section with Luxury Showcase Cards
+     4 DURATION OPTIONS: Clean First Section with Luxury Showcase Cards
      ========================================================================== -->
 <section class="section nomad-first-section" id="options">
   <div class="container">

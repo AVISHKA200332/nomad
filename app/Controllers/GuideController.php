@@ -8,10 +8,22 @@ class GuideController extends Controller
 {
     public function index(): void
     {
+        if (session_status() === PHP_SESSION_NONE && !headers_sent()) {
+            @session_start();
+        }
+
+        $feedbackSuccess = $_SESSION['feedback_success'] ?? null;
+        $feedbackError = $_SESSION['feedback_error'] ?? null;
+        if (isset($_SESSION)) {
+            unset($_SESSION['feedback_success'], $_SESSION['feedback_error']);
+        }
+
         $data = [
             'metaTitle' => 'Sri Lanka Guide & Insights | The Lankan Nomad',
             'metaDescription' => 'Practical information and thoughtful inspiration for people planning to spend more time in Sri Lanka. Choosing regions, accommodation, transport, connectivity, and local living.',
             'activePage' => 'guide',
+            'feedbackSuccess' => $feedbackSuccess,
+            'feedbackError' => $feedbackError,
 
             'hero' => [
                 'eyebrow' => 'LOCAL KNOWLEDGE &amp; PRACTICAL ADVICE',
@@ -119,6 +131,79 @@ class GuideController extends Controller
         ];
 
         $this->render('pages/guide', $data);
+    }
+
+    public function submitFeedback(): void
+    {
+        if (session_status() === PHP_SESSION_NONE && !headers_sent()) {
+            @session_start();
+        }
+
+        $rating = (int) ($_POST['rating'] ?? 0);
+        $topicArea = trim($_POST['topic_area'] ?? '');
+        $name = trim($_POST['name'] ?? '');
+        $email = trim($_POST['email'] ?? '');
+        $message = trim($_POST['feedback_message'] ?? '');
+
+        $isAjax = (!empty($_SERVER['HTTP_X_REQUESTED_WITH']) && strtolower($_SERVER['HTTP_X_REQUESTED_WITH']) === 'xmlhttprequest')
+               || (isset($_SERVER['HTTP_ACCEPT']) && strpos($_SERVER['HTTP_ACCEPT'], 'application/json') !== false);
+
+        if ($rating < 1 || $rating > 5 || empty($topicArea) || empty($message)) {
+            $errorText = 'Please select a star rating, choose a topic area, and share your feedback before submitting.';
+
+            if ($isAjax) {
+                if (!headers_sent()) {
+                    header('Content-Type: application/json');
+                    http_response_code(422);
+                }
+                echo json_encode(['success' => false, 'message' => $errorText]);
+                return;
+            }
+
+            if (isset($_SESSION)) {
+                $_SESSION['feedback_error'] = $errorText;
+            }
+            if (!headers_sent()) {
+                header('Location: ' . url('/guide#feedback-section'));
+            }
+            return;
+        }
+
+        $feedbackData = [
+            'timestamp' => date('Y-m-d H:i:s'),
+            'rating' => $rating,
+            'topic_area' => $topicArea,
+            'name' => $name !== '' ? $name : 'Anonymous',
+            'email' => $email,
+            'message' => $message
+        ];
+
+        $logDir = defined('ROOT_PATH') ? ROOT_PATH . '/storage/logs' : __DIR__ . '/../../storage/logs';
+        if (!is_dir($logDir)) {
+            @mkdir($logDir, 0777, true);
+        }
+        @file_put_contents(
+            $logDir . '/feedback.log',
+            json_encode($feedbackData, JSON_UNESCAPED_UNICODE) . PHP_EOL,
+            FILE_APPEND
+        );
+
+        $successText = 'Thank you for your feedback! Your insights help us improve our guides and services.';
+
+        if ($isAjax) {
+            if (!headers_sent()) {
+                header('Content-Type: application/json');
+            }
+            echo json_encode(['success' => true, 'message' => $successText]);
+            return;
+        }
+
+        if (isset($_SESSION)) {
+            $_SESSION['feedback_success'] = $successText;
+        }
+        if (!headers_sent()) {
+            header('Location: ' . url('/guide#feedback-section'));
+        }
     }
 }
 

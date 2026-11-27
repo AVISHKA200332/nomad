@@ -25,33 +25,12 @@
     </header>
 
     <!-- ==========================================================================
-         2. TOP CONTACT METHOD CARDS (4-Column Grid)
+         2. TOP CONTACT METHOD CARDS (3-Column Grid)
          ========================================================================== -->
     <section class="cmethod-grid" aria-label="Contact Methods">
       
-      <!-- Card 1: Call Us -->
-      <div class="cmethod-card" data-animate="fade-up" data-delay="100">
-        <div class="cmethod-icon-circle">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path>
-          </svg>
-        </div>
-        <span class="cmethod-label">CALL US</span>
-        <div class="cmethod-value">+94 77 123 4567</div>
-        <div class="cmethod-note">Mon – Fri, 9am – 6pm</div>
-        <a href="tel:+94771234567" class="cmethod-link">
-          <span>Call now</span>
-          <span class="cmethod-arrow">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </span>
-        </a>
-      </div>
-
-      <!-- Card 2: Email Us (Active / Highlighted Royal Blue Featured Card) -->
-      <div class="cmethod-card cmethod-card-featured" data-animate="fade-up" data-delay="180">
+      <!-- Card 1: Email Us (Active / Highlighted Royal Blue Featured Card) -->
+      <div class="cmethod-card cmethod-card-featured" data-animate="fade-up" data-delay="100">
         <div class="cmethod-icon-circle is-white">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
@@ -72,41 +51,40 @@
         </a>
       </div>
 
-      <!-- Card 3: Visit Us -->
-      <div class="cmethod-card" data-animate="fade-up" data-delay="260">
-        <div class="cmethod-icon-circle">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
-            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-            <circle cx="12" cy="10" r="3"></circle>
-          </svg>
-        </div>
-        <span class="cmethod-label">VISIT US</span>
-        <div class="cmethod-value">Pedlar St, Galle Fort</div>
-        <div class="cmethod-note">Southern Province, Sri Lanka</div>
-        <a href="#office-map" class="cmethod-link">
-          <span>Get directions</span>
-          <span class="cmethod-arrow">
-            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </span>
-        </a>
-      </div>
-
-      <!-- Card 4: Support Hours -->
-      <div class="cmethod-card" data-animate="fade-up" data-delay="340">
+      <!-- Card 2: Working Hours -->
+      <div class="cmethod-card" data-animate="fade-up" data-delay="180">
         <div class="cmethod-icon-circle">
           <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="12" cy="12" r="10"></circle>
             <polyline points="12 6 12 12 16 14"></polyline>
           </svg>
         </div>
-        <span class="cmethod-label">SUPPORT HOURS</span>
-        <div class="cmethod-value">Mon – Sat, 9am – 6pm</div>
-        <div class="cmethod-note">Closed on Sundays</div>
-        <a href="#office-schedule" class="cmethod-link">
-          <span>View schedule</span>
+        <span class="cmethod-label">WORKING HOURS</span>
+        <div class="cmethod-value">Mon – Fri, 9am – 6pm</div>
+        <div class="cmethod-note">Sat: 10am – 4pm (IST) &bull; Sun: Closed</div>
+        <a href="#enquiry-form" class="cmethod-link">
+          <span>Send an enquiry</span>
+          <span class="cmethod-arrow">
+            <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="5" y1="12" x2="19" y2="12"></line>
+              <polyline points="12 5 19 12 12 19"></polyline>
+            </svg>
+          </span>
+        </a>
+      </div>
+
+      <!-- Card 3: Consultations -->
+      <div class="cmethod-card" data-animate="fade-up" data-delay="260">
+        <div class="cmethod-icon-circle">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+          </svg>
+        </div>
+        <span class="cmethod-label">CONSULTATIONS</span>
+        <div class="cmethod-value">Open for Consultations</div>
+        <div class="cmethod-note">Personalised online trip &amp; stay planning</div>
+        <a href="#enquiry-form" class="cmethod-link">
+          <span>Book a consultation</span>
           <span class="cmethod-arrow">
             <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
               <line x1="5" y1="12" x2="19" y2="12"></line>
@@ -118,117 +96,7 @@
     </section>
 
     <!-- ==========================================================================
-         3. OFFICE LOCATION & SCHEDULE (Split 2-Column Section)
-         ========================================================================== -->
-    <section class="office-split-grid" id="office-map" aria-label="Office Location and Schedule">
-      
-      <!-- Left Card: Interactive Dark Radar / Map Card -->
-      <div class="office-radar-card" id="officeRadarCard" data-animate="fade-up">
-        <div class="radar-header">
-          <span class="radar-tag">Office location</span>
-          <div class="radar-zoom-ctrl">
-            <button class="radar-zoom-btn" id="radarZoomIn" title="Zoom in" aria-label="Zoom in">+</button>
-            <button class="radar-zoom-btn" id="radarZoomOut" title="Zoom out" aria-label="Zoom out">&minus;</button>
-          </div>
-        </div>
-
-        <!-- Radar Interactive Viewport -->
-        <div class="radar-viewport" id="radarViewport">
-          <!-- Topographic Contour / Grid SVG -->
-          <svg class="radar-grid-svg" viewBox="0 0 600 400" fill="none" xmlns="http://www.w3.org/2000/svg">
-            <defs>
-              <radialGradient id="gridGlow" cx="33%" cy="48%" r="60%">
-                <stop offset="0%" stop-color="#129be0" stop-opacity="0.3"/>
-                <stop offset="100%" stop-color="#004782" stop-opacity="0"/>
-              </radialGradient>
-            </defs>
-            <rect width="600" height="400" fill="url(#gridGlow)"/>
-
-            <!-- Grid Lines -->
-            <line x1="200" y1="0" x2="200" y2="400" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
-            <line x1="0" y1="192" x2="600" y2="192" stroke="rgba(255, 255, 255, 0.08)" stroke-width="1.5"/>
-            <line x1="400" y1="0" x2="400" y2="400" stroke="rgba(255, 255, 255, 0.04)" stroke-dasharray="4 4"/>
-            <line x1="0" y1="100" x2="600" y2="100" stroke="rgba(255, 255, 255, 0.04)" stroke-dasharray="4 4"/>
-            <line x1="0" y1="300" x2="600" y2="300" stroke="rgba(255, 255, 255, 0.04)" stroke-dasharray="4 4"/>
-
-            <!-- Topo / Sounding Rings -->
-            <ellipse cx="200" cy="192" rx="140" ry="110" stroke="rgba(18, 155, 224, 0.22)" stroke-width="1.5"/>
-            <ellipse cx="200" cy="192" rx="220" ry="160" stroke="rgba(37, 68, 236, 0.12)" stroke-width="1" stroke-dasharray="6 6"/>
-            <ellipse cx="440" cy="140" rx="90" ry="60" fill="rgba(37, 68, 236, 0.04)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
-            <ellipse cx="120" cy="140" rx="70" ry="50" fill="rgba(37, 68, 236, 0.05)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
-            <ellipse cx="450" cy="290" rx="80" ry="55" fill="rgba(37, 68, 236, 0.04)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
-            <ellipse cx="160" cy="310" rx="85" ry="55" fill="rgba(37, 68, 236, 0.05)" stroke="rgba(255, 255, 255, 0.06)" stroke-width="1"/>
-
-            <!-- Gentle curved travel route path -->
-            <path d="M 40,240 Q 140,210 200,192 T 360,180 T 560,190" stroke="rgba(255, 255, 255, 0.22)" stroke-width="1.8" stroke-dasharray="4 6"/>
-          </svg>
-
-          <!-- Rotating Radar Scanning Beam -->
-          <div class="radar-scanner-beam"></div>
-
-          <!-- Pulsing Radar Beacon Pin -->
-          <div class="radar-beacon-wrap">
-            <div class="beacon-ring"></div>
-            <div class="beacon-ring"></div>
-            <div class="beacon-ring"></div>
-            <div class="beacon-center-dot"></div>
-          </div>
-        </div>
-
-        <!-- Floating Location Badge -->
-        <div class="radar-location-badge">
-          <div class="radar-badge-icon">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-              <circle cx="12" cy="10" r="3"></circle>
-            </svg>
-          </div>
-          <div class="radar-badge-text">
-            <span class="radar-badge-title">The Lankan Nomad Head Office</span>
-            <span class="radar-badge-subtitle">Pedlar St, Galle Fort, Sri Lanka</span>
-          </div>
-        </div>
-      </div>
-
-      <!-- Right Card: Visit Us For Coffee & Schedule -->
-      <div class="office-info-card" id="office-schedule" data-animate="fade-up" data-delay="150">
-        <div>
-          <span class="office-pill">Our Office</span>
-          <h2 class="office-title">Visit us for a coffee and a plan.</h2>
-          <p class="office-desc">
-            Drop by to talk through ideas in person, browse routes on the big screen and meet the people who will plan your trip.
-          </p>
-        </div>
-
-        <div class="sched-table">
-          <div class="sched-row">
-            <span class="sched-day">Monday – Friday</span>
-            <span class="sched-time">9:00 am – 6:00 pm</span>
-          </div>
-          <div class="sched-row">
-            <span class="sched-day">Saturday</span>
-            <span class="sched-time">10:00 am – 4:00 pm</span>
-          </div>
-          <div class="sched-row">
-            <span class="sched-day">Sunday</span>
-            <span class="sched-time is-closed">Closed</span>
-          </div>
-        </div>
-
-        <a href="https://maps.google.com/?q=Pedlar+Street+Galle+Fort+Sri+Lanka" target="_blank" rel="noopener noreferrer" class="btn-office-directions">
-          <span>Get Directions</span>
-          <span class="btn-circle-arrow">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-              <line x1="5" y1="12" x2="19" y2="12"></line>
-              <polyline points="12 5 19 12 12 19"></polyline>
-            </svg>
-          </span>
-        </a>
-      </div>
-    </section>
-
-    <!-- ==========================================================================
-         4. CONSULTATION & TRIP PLANNING FORM SECTION (Properly Aligned Card)
+         3. CONSULTATION & TRIP PLANNING FORM SECTION (Properly Aligned Card)
          ========================================================================== -->
     <section class="consult-wrap" id="enquiry-form" data-animate="fade-up">
       <!-- Section Header: Centered & Cleanly Aligned (Image removed) -->
@@ -312,7 +180,10 @@
               <label for="length_of_stay" class="cform-label">Trip Types <span class="req">*</span></label>
               <select name="length_of_stay" id="length_of_stay" class="cform-select" required>
                 <option value="" disabled selected>Choose your selected trip</option>
+                <option value="Extended Stay (1 Month)" <?= ($preselected['duration'] ?? '') === '1-month' ? 'selected' : '' ?>>Extended Stay (1 Month)</option>
+                <option value="Extended Stay (2 Months)" <?= ($preselected['duration'] ?? '') === '2-months' ? 'selected' : '' ?>>Extended Stay (2 Months)</option>
                 <option value="Extended Stay (3 Months)" <?= ($preselected['duration'] ?? '') === '3-months' ? 'selected' : '' ?>>Extended Stay (3 Months)</option>
+                <option value="Extended Stay (4 Months)" <?= ($preselected['duration'] ?? '') === '4-months' ? 'selected' : '' ?>>Extended Stay (4 Months)</option>
                 <option value="Extended Stay (6 Months)" <?= ($preselected['duration'] ?? '') === '6-months' ? 'selected' : '' ?>>Extended Stay (6 Months)</option>
                 <option value="Extended Stay (12 Months)" <?= ($preselected['duration'] ?? '') === '12-months' ? 'selected' : '' ?>>Extended Stay (12 Months)</option>
                 <option value="Digital Nomad & Remote Work">Digital Nomad &amp; Remote Work</option>

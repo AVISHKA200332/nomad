@@ -32,6 +32,8 @@ $router->get('/about', 'AboutController@index');
 // Page 07: Sri Lanka Guide / Blog
 $router->get('/guide', 'GuideController@index');
 $router->get('/blog', 'GuideController@index');
+$router->post('/guide/feedback', 'GuideController@submitFeedback');
+$router->post('/blog/feedback', 'GuideController@submitFeedback');
 
 // Page 08: Frequently Asked Questions
 $router->get('/faq', 'FaqController@index');

@@ -36,7 +36,7 @@ class HomeController extends Controller
                 ],
                 [
                     'number' => '130+',
-                    'label' => 'Global Destinations',
+                    'label' => 'Local Destinations',
                     'highlight' => false
                 ]
             ],

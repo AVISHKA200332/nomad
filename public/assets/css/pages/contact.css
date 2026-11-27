@@ -63,11 +63,11 @@
 }
 
 /* ==========================================================================
-   2. TOP CONTACT METHOD CARDS (4-Column Grid)
+   2. TOP CONTACT METHOD CARDS (3-Column Grid)
    ========================================================================== */
 .cmethod-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
+  grid-template-columns: repeat(3, 1fr);
   gap: 22px;
   margin-bottom: 48px;
 }
