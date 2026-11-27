@@ -62,6 +62,7 @@ class ContactController extends Controller
         $lastName = trim($_POST['last_name'] ?? '');
         $email = trim($_POST['email'] ?? '');
         $country = trim($_POST['country'] ?? '');
+        $whatsapp = trim($_POST['whatsapp'] ?? '');
         $arrivalDate = trim($_POST['arrival_date'] ?? '');
         $lengthOfStay = trim($_POST['length_of_stay'] ?? '');
         $travellers = trim($_POST['travellers'] ?? '');
@@ -72,7 +73,7 @@ class ContactController extends Controller
                || (isset($_SERVER['HTTP_ACCEPT']) && strpos($_SERVER['HTTP_ACCEPT'], 'application/json') !== false);
 
         if (
-            empty($firstName) || empty($lastName) || empty($email) ||
+            empty($firstName) || empty($lastName) || empty($email) || empty($whatsapp) ||
             empty($country) || empty($arrivalDate) || empty($lengthOfStay) ||
             empty($travellers) || empty($destination) || !$consent
         ) {
@@ -190,6 +191,7 @@ class ContactController extends Controller
       <table class="info-table">
         <tr><td class="label">Client Name:</td><td class="val"><strong>' . $clientName . '</strong></td></tr>
         <tr><td class="label">Work Email:</td><td class="val"><a href="mailto:' . $clientEmail . '" style="color: #2544ec; text-decoration: none;">' . $clientEmail . '</a></td></tr>
+        <tr><td class="label">Phone Number:</td><td class="val">' . htmlspecialchars($data['whatsapp'] ?? 'N/A') . '</td></tr>
         <tr><td class="label">Travel Date:</td><td class="val">' . htmlspecialchars($data['arrival_date'] ?? 'N/A') . '</td></tr>
         <tr><td class="label">Trip Types:</td><td class="val">' . htmlspecialchars($data['length_of_stay'] ?? 'N/A') . '</td></tr>
         <tr><td class="label">Estimated Budget:</td><td class="val">' . htmlspecialchars($data['budget'] ?? 'N/A') . '</td></tr>
@@ -235,6 +237,7 @@ class ContactController extends Controller
             'subject' => $subject,
             'client_name' => $data['first_name'] . ' ' . $data['last_name'],
             'client_email' => $data['email'],
+            'client_phone' => $data['whatsapp'],
             'travel_date' => $data['arrival_date'],
             'trip_type' => $data['length_of_stay'],
             'budget' => $data['budget'],

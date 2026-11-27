@@ -152,7 +152,29 @@
             </div>
           </div>
 
-          <!-- Row 2: Travel Date & Work Email -->
+          <!-- Row 2: Work Email & Phone Number -->
+          <div class="cform-row-2">
+            <div class="cform-group">
+              <label for="email" class="cform-label">Work Email <span class="req">*</span></label>
+              <input type="email" 
+                     name="email" 
+                     id="email" 
+                     class="cform-input" 
+                     placeholder="example@company.com" 
+                     required>
+            </div>
+            <div class="cform-group">
+              <label for="whatsapp" class="cform-label">Phone Number <span class="req">*</span></label>
+              <input type="tel" 
+                     name="whatsapp" 
+                     id="whatsapp" 
+                     class="cform-input" 
+                     placeholder="+94 77 123 4567" 
+                     required>
+            </div>
+          </div>
+
+          <!-- Row 3: Travel Date & Trip Types -->
           <div class="cform-row-2">
             <div class="cform-group">
               <label for="arrival_date" class="cform-label">Travel Date <span class="req">*</span></label>
@@ -163,19 +185,6 @@
                      placeholder="DD/MM/YYYY" 
                      required>
             </div>
-            <div class="cform-group">
-              <label for="email" class="cform-label">Work Email <span class="req">*</span></label>
-              <input type="email" 
-                     name="email" 
-                     id="email" 
-                     class="cform-input" 
-                     placeholder="example@company.com" 
-                     required>
-            </div>
-          </div>
-
-          <!-- Row 3: Trip Types & Estimated Budget -->
-          <div class="cform-row-2">
             <div class="cform-group">
               <label for="length_of_stay" class="cform-label">Trip Types <span class="req">*</span></label>
               <select name="length_of_stay" id="length_of_stay" class="cform-select" required>
@@ -192,17 +201,18 @@
                 <option value="Highlands & Cultural Heritage">Highlands &amp; Cultural Heritage</option>
               </select>
             </div>
+          </div>
 
-            <div class="cform-group">
-              <label for="budget" class="cform-label">Estimated Budget <span class="req">*</span></label>
-              <select name="budget" id="budget" class="cform-select" required>
-                <option value="" disabled selected>Select one...</option>
-                <option value="$1,500 – $3,000">$1,500 – $3,000</option>
-                <option value="$3,000 – $6,000">$3,000 – $6,000</option>
-                <option value="$6,000 – $10,000">$6,000 – $10,000</option>
-                <option value="$10,000+">$10,000+</option>
-              </select>
-            </div>
+          <!-- Row 4: Estimated Budget -->
+          <div class="cform-group">
+            <label for="budget" class="cform-label">Estimated Budget <span class="req">*</span></label>
+            <select name="budget" id="budget" class="cform-select" required>
+              <option value="" disabled selected>Select one...</option>
+              <option value="$1,500 – $3,000">$1,500 – $3,000</option>
+              <option value="$3,000 – $6,000">$3,000 – $6,000</option>
+              <option value="$6,000 – $10,000">$6,000 – $10,000</option>
+              <option value="$10,000+">$10,000+</option>
+            </select>
           </div>
 
           <!-- Row 4: Message -->
@@ -218,7 +228,6 @@
           <!-- Smart Compatible Fields (ensuring full support for controller & automated test suite) -->
           <div style="display: none;">
             <input type="text" name="country" id="country" value="International Traveller">
-            <input type="tel" name="whatsapp" id="whatsapp" value="">
             <input type="text" name="travellers" id="travellers" value="1 Solo Traveller">
             <input type="text" name="destination" id="destination" value="Sri Lanka Islandwide">
             <input type="text" name="accommodation_type" id="accommodation_type" value="Boutique / Villa">

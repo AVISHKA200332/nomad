@@ -124,7 +124,7 @@ $currentPage = $activePage ?? 'home';
     <div class="footer-bottom">
       <div class="footer-copyright-group">
         <p class="footer-copyright">
-          &copy; All in this document are fully owned by Ardent Hive Creative Marketing Agency - 2026
+          &copy; All in this document are fully owned by Orbis Global - 2026
         </p>
       </div>
       <div class="footer-legal-links">

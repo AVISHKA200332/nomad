@@ -59,13 +59,15 @@ document.addEventListener('DOMContentLoaded', () => {
       const firstName = form.querySelector('[name="first_name"]');
       const lastName = form.querySelector('[name="last_name"]');
       const email = form.querySelector('[name="email"]');
+      const phone = form.querySelector('[name="whatsapp"]');
       const travelDate = form.querySelector('[name="arrival_date"]');
 
-      if (!firstName?.value.trim() || !lastName?.value.trim() || !email?.value.trim()) {
-        showAlert('Please fill in your name, last name, and email address.', 'error');
+      if (!firstName?.value.trim() || !lastName?.value.trim() || !email?.value.trim() || !phone?.value.trim()) {
+        showAlert('Please fill in your name, last name, email address, and phone number.', 'error');
         if (!firstName?.value.trim()) firstName?.focus();
         else if (!lastName?.value.trim()) lastName?.focus();
-        else email?.focus();
+        else if (!email?.value.trim()) email?.focus();
+        else phone?.focus();
         return;
       }
 
