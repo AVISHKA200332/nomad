@@ -1,5 +1,8 @@
 <?php
 
+// Set default timezone to Sri Lanka Standard Time (+05:30)
+date_default_timezone_set('Asia/Colombo');
+
 // Define base paths
 if (!defined('ROOT_PATH')) define('ROOT_PATH', dirname(__DIR__));
 if (!defined('APP_PATH')) define('APP_PATH', ROOT_PATH . '/app');
