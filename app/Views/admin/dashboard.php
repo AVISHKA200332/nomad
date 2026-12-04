@@ -136,6 +136,9 @@ $searchQuery = $filters['search'] ?? '';
       ?>
       <div class="detail-header">
         <div class="detail-header-info">
+          <button type="button" class="btn-admin btn-admin--ghost btn-admin--sm mobile-back-btn" id="mobileBackToListBtn">
+            &larr; Back to Messages
+          </button>
           <div class="detail-badges">
             <span class="type-badge type-badge--<?= htmlspecialchars($activeMessage['type']) ?>">
               <?= $activeMessage['type'] === 'webmail' ? 'Company Webmail' : ($activeMessage['type'] === 'enquiry' ? 'Stay Enquiry' : 'Guide Feedback') ?>

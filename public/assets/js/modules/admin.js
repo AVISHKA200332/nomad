@@ -275,6 +275,14 @@
     }
   }
 
+  // Mobile back-to-list button
+  document.addEventListener('click', (e) => {
+    if (e.target.closest('#mobileBackToListBtn')) {
+      const workspace = document.querySelector('.inbox-workspace');
+      if (workspace) workspace.classList.remove('is-mobile-detail');
+    }
+  });
+
   // Click on message row to load details
   const messageList = document.getElementById('messageList');
   if (messageList) {
@@ -287,6 +295,9 @@
       document.querySelectorAll('.msg-row.is-selected').forEach((r) => r.classList.remove('is-selected'));
       const row = btn.closest('.msg-row');
       if (row) row.classList.add('is-selected');
+
+      const workspace = document.querySelector('.inbox-workspace');
+      if (workspace) workspace.classList.add('is-mobile-detail');
 
       try {
         const res = await fetch(buildUrl('/admin/message?id=' + encodeURIComponent(id)), {
