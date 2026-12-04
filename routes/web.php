@@ -48,3 +48,24 @@ $router->post('/plan-your-stay', 'ContactController@submit');
 $router->get('/privacy-policy', 'LegalController@privacy');
 $router->get('/terms', 'LegalController@terms');
 $router->get('/cookie-policy', 'LegalController@cookie');
+
+// Admin Portal Routes
+$router->get('/admin/login', 'AdminController@loginForm');
+$router->post('/admin/login', 'AdminController@login');
+$router->get('/admin/logout', 'AdminController@logout');
+$router->post('/admin/logout', 'AdminController@logout');
+
+$router->get('/admin', 'AdminController@dashboard');
+$router->get('/admin/messages', 'AdminController@dashboard');
+$router->get('/admin/message', 'AdminController@showMessage');
+$router->post('/admin/messages/reply', 'AdminController@reply');
+$router->post('/admin/messages/delete', 'AdminController@delete');
+$router->post('/admin/messages/bulk-delete', 'AdminController@bulkDelete');
+$router->post('/admin/messages/toggle-read', 'AdminController@toggleRead');
+
+$router->get('/admin/sent', 'AdminController@sentEmails');
+$router->get('/admin/email-preview', 'AdminController@previewEmail');
+
+$router->get('/admin/settings', 'AdminController@settings');
+$router->post('/admin/settings', 'AdminController@saveSettings');
+$router->post('/admin/settings/test-mail', 'AdminController@sendTestMail');
