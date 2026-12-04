@@ -1298,6 +1298,11 @@
   }
   .inbox-workspace.is-mobile-detail .inbox-detail-panel {
     display: flex;
+    flex-direction: column;
+    width: 100%;
+  }
+  .detail-facts-grid {
+    grid-template-columns: 1fr;
   }
   .inbox-list-panel {
     max-height: none;
